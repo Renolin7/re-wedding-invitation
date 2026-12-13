@@ -52,14 +52,14 @@ export class App {
         title: 'Holy Matrimony | Renolin & Evanchelin',
         start: '2027-01-18T10:00:00+05:30',
         end: '2027-01-18T11:30:00+05:30',
-        location: 'CSI Church Punniyadi, CSI Church Rd, Punnaiyadi, South Thamarai Kulam, Thenthamaraikulam, Tamil Nadu 629701',
+        location: 'CSI Church Punniyadi, CSI Church Rd, Punnaiyadi, South Thamarai Kulam, Tamil Nadu 629701',
         details: 'Holy Matrimony service for Renolin R and Evanchelin P.',
       },
       reception: {
         title: 'Wedding Reception | Renolin & Evanchelin',
         start: '2027-01-18T18:00:00+05:30',
         end: '2027-01-18T22:00:00+05:30',
-        location: 'C.S.I Parish Hall, Pilankantuvilai',
+        location: 'C.S.I Parish Hall, Pilankantuvilai, Muthalar',
         details: 'Wedding reception and dinner for Renolin R and Evanchelin P.',
       },
       all: {
