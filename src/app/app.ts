@@ -57,7 +57,7 @@ export class App {
       },
       reception: {
         title: 'Wedding Reception | Renolin & Evanchelin',
-        start: '2027-01-18T18:00:00+05:30',
+        start: '2027-01-18T17:30:00+05:30',
         end: '2027-01-18T22:00:00+05:30',
         location: 'C.S.I Parish Hall, Pilankantuvilai, Muthalar',
         details: 'Wedding reception and dinner for Renolin R and Evanchelin P.',
@@ -67,7 +67,7 @@ export class App {
         start: '2027-01-18T10:00:00+05:30',
         end: '2027-01-18T22:00:00+05:30',
         location: 'Kanyakumari, Tamil Nadu',
-        details: 'Holy Matrimony at 10:00 AM, followed by the wedding reception at 6:00 PM.',
+        details: 'Holy Matrimony at 10:00 AM, followed by the wedding reception at 5:30 PM.',
       },
     };
     const event = events[kind];
